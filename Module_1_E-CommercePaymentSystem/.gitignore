@@ -1,0 +1,24 @@
+
+# .NET build files
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# IDE files
+.idea/
+.vscode/
+
+# Debug and Release
+[Dd]ebug/
+[Rr]elease/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
